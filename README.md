@@ -20,7 +20,7 @@ Focused on real-time computer vision and embedded systems for next-generation mo
 ### 🔬 Research & Engineering Highlights
 
 - **Aerospace & Embedded Systems (PotyraSat & Potiguar Rocket Design):** Designing embedded software, telemetry, and electronics for nanosatellite (CubeSat) and rocketry platforms.
-- **Edge AI & Computer Vision (LIND — nPITI/IMD):** Contributed to the developing and benchmarking of **Meta DINOv2** (Vision Transformers) and **YOLO** models for real-time structural defect detection, deployed on dedicated GPU servers and **NVIDIA Jetson Nano**.
+- **Edge AI & Computer Vision (LIND — nPITI/IMD):** Contributed to the developing and benchmarking of **Meta DINOv2** (Vision Transformers) and **YOLO** models for real-time structural defect detection, deployed on **NVIDIA Jetson Nano**.
 - **Graduate-Level Coursework (PPgEMECA/UFRN):** Completed Master's-level courses in *Robotic Vision* and *Robotic Perception*.
 - **Publications:** Author and co-author of **3+ peer-reviewed papers** presented at aerospace and engineering conferences (*Spaceweek*, *III CAB*).
 
