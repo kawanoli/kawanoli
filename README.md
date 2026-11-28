@@ -1,66 +1,52 @@
-<!---
-![Banner do GitHub](https://github.com/user-attachments/assets/32d2219a-902b-4af2-989f-98ddee670a7f)
-<img src="https://github.com/user-attachments/assets/32d2219a-902b-4af2-989f-98ddee670a7f"/>
---->
-![teste2](https://github.com/user-attachments/assets/d038dcd3-2e0d-4c81-a269-e9529108880c)
-<h1>Welcome to my Github!😊</h1>
+![Banner](https://github.com/user-attachments/assets/d038dcd3-2e0d-4c81-a269-e9529108880c)
 
-<!---
-[Portfólio](https://joaosilva.com/portfolio)
---->
+# Hi, I'm Kawan Oliveira 👋
 
+**Computer Engineering @ UFRN** | **Computer Vision, Edge AI & Aerospace Embedded Systems**
 
+Focused on real-time computer vision and embedded systems for next-generation mobility—from nanosatellites and aircraft to autonomous vehicles.
 
-- 👀 I’m interested in Embedded Systems, IoT, Robotics and mobility systems such as Automotive systems, Aircrafts and Airplanes, and Rocketry
-- ❤️ Currently in love with OpenCV  <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" width="20" height="20" />
-- 📘 Computer Engineering student in UFRN 
-- 🌱 Currently focusing on learning more about Microcontrollers, RTOS and Computer Vision
-- 💞️ Looking to collaborate on new challenges
-<p></p>
-Hello 👋! My name is Kawan, i'm a 21yo Computer Engineering student in UFRN looking for opportunities in embedded systems and embedded software, especially with OpenCV and Computer Vision applied techniques.
-<p></p>
-I apreciate machine learning and deep learning also, since they can be pretty valuable for aplications in embedded systems/software.
+<p align="left">
+  <a href="https://www.linkedin.com/in/kawan-oliveira-187427291" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:kawan.oliveira.712@ufrn.edu.br">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-<p align="center">🚀🚀 Currently a member of the electronics sector in Potiguar Rocket Design (PRD) -> www.instagram.com/potiguarrocket/</p>
+### 🔬 Research & Engineering Highlights
+
+- **Aerospace & Embedded Systems (PotyraSat & Potiguar Rocket Design):** Designing embedded software, telemetry, and electronics for nanosatellite (CubeSat) and rocketry platforms.
+- **Edge AI & Computer Vision (LIND — nPITI/IMD):** Contributed to the developing and benchmarking of **Meta DINOv2** (Vision Transformers) and **YOLO** models for real-time structural defect detection, deployed on dedicated GPU servers and **NVIDIA Jetson Nano**.
+- **Graduate-Level Coursework (PPgEMECA/UFRN):** Completed Master's-level courses in *Robotic Vision* and *Robotic Perception*.
+- **Publications:** Author and co-author of **3+ peer-reviewed papers** presented at aerospace and engineering conferences (*Spaceweek*, *III CAB*).
 
 ---
 
-Additionally, i have a few experience with Dart  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="20" height="20" />, which I’ve used in personal projects and to develop mobile applications that interact with embedded systems.
+### 🛠️ Tech Stack
 
-<p></p>
-📫 How to reach me:
-<div>
-<a href="https://instagram.com/kaw_yyy" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/kawan-oliveira-187427291" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-<a href = "mailto:kawan.oliveira.712@ufrn.edu.br"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<br>
-<p></p>
-          
-- In continuous learning:
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40"/>
-<img src="https://www.svgrepo.com/show/349342/docker.svg" width="40" height="40"/> 
-<p></p>
+**AI & Computer Vision**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black)
+![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
-- Interested in learning:
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opentelemetry/opentelemetry-original.svg" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="40" height="40"/>
-<img src="https://user-images.githubusercontent.com/103866722/194773833-8571f323-4fa8-4036-a51c-57b9d29c683b.svg" width="40" height="40"/>   
-            
-Aspiring to enhance my proficiency in machine learning, Computer Vision and deep learning to apply these skills in embedded systems and softwares in general, i welcome opportunities to learn about relevant technologies and collaborate in this field.
-<p></p>
-Feel free to reach out if you have any exciting opportunities or suggestions! 😉
-<p></p>
+**Embedded & Systems**  
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Embedded Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-008080?style=flat-square&logo=arm&logoColor=white)
 
-          
-<!---
-kawanoli/kawanoli is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Infrastructure & Tools**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 🤝 Open to Collaborate
+Currently open to **Software / AI Engineering internships**, **national or international research collaborations** (Computer Vision, Robotics, Aerospace), and **open-source contributions**. Feel free to reach out via LinkedIn or email.
